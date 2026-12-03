@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Camera Lens and Aperture Outer Ring -->
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M54,24C37.4,24,24,37.4,24,54s13.4,30,30,30s30,-13.4,30,-30S70.6,24,54,24z M54,78c-13.3,0,-24,-10.7,-24,-24s10.7,-24,24,-24s24,10.7,24,24S67.3,78,54,78z" />
+        
+    <!-- Glass Lens Highlights -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M54,34c-11,0,-20,9,-20,20s9,20,20,20s20,-9,20,-20S65,34,54,34z M54,70c-8.8,0,-16,-7.2,-16,-16s7.2,-16,16,-16s16,7.2,16,16S62.8,70,54,70z" />
+
+    <!-- Scrolling Text Overlay Lines -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,44h32v3H38z" />
+    <path
+        android:fillColor="#14FF5E"
+        android:pathData="M42,50h24v3H42z" />
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M36,56h36v3H36z" />
+    <path
+        android:fillColor="#14FF5E"
+        android:pathData="M46,62h16v3H46z" />
+</vector>
